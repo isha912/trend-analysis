@@ -1,0 +1,16 @@
+# ML Project
+
+## Overview
+Using a dataset of ~7,787 titles, this project analyzes content type distribution, monthly and 
+yearly release patterns, and genre preferences.  Performed extensive feature 
+engineering for a cleaner analysis, trend visualizations, and time series forecasting 
+(ARIMA) to predict future content direction as well.
+
+## Tech Stack
+- Python
+- NumPy
+- Pandas
+- Scikit-learn
+
+## How to Run
+Open ProjectCode.ipynb and run all cells.
